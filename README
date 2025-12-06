@@ -1,0 +1,101 @@
+🔗 Global Blockchain Management System — Spring Boot & MySQL
+
+Welcome to the Global Blockchain Management System (GBMS) — a secure, high-performance backend platform built using Java, Spring Boot, and MySQL.
+This system simulates core blockchain functionalities such as block creation, transaction management, chain validation, distributed node simulation, and cryptographic hashing — all wrapped in a clean and modular RESTful API architecture.
+
+👨‍💻 Developer Profile
+
+👋 Author: Asoh Yannick
+💼 Role: Java Backend Developer
+🧠 Expertise:
+
+Core Java • Algorithms • Cryptographic Hashing (SHA-256)
+
+Spring Boot • Spring Security • JWT Authentication
+
+MySQL • Docker • Distributed Systems Concepts
+
+RESTful API Design • Microservices • Clean Architecture
+
+“I build secure, reliable, and scalable backend systems powered by modern Java and Spring technologies.”
+
+🔗 Project Overview
+
+The Global Blockchain Management System is engineered to provide a realistic server-side implementation of blockchain fundamentals.
+It is ideal for learning, research, or foundational integration into more complex decentralized systems.
+
+🌟 Key Blockchain Features
+Status	Feature
+🟩 Block Creation & Mining (SHA-256 Hashing)
+🟩 Transaction Processing & Validation
+🟩 Merkle Tree Construction (optional module)
+🟩 Blockchain Integrity & Chain Validation
+🟩 Node Simulation & Peer Communication (REST-based)
+🟩 Wallet Management & Key Generation
+🟩 Proof-of-Work Simulation
+🟩 Role-Based Access using JWT + Spring Security
+🟩 Full REST API for Blockchain Operations
+
+🟩 Indicates fully implemented & tested features.
+
+⚙️ Tech Stack
+Layer	Technology
+Backend Framework	Spring Boot
+Database	MySQL
+ORM / Persistence	Spring Data JPA
+Security	Spring Security • JWT Authentication
+Cryptography	SHA-256 Hashing (Java Security)
+Containerization	Docker
+Build Tool	Maven
+Documentation	Swagger / OpenAPI
+📘 API Endpoints Summary
+
+Below is a high-level overview of the API structure:
+
+Category	Description	Example Endpoint
+🟩 Auth	Login, token refresh	/api/v1/auth/login
+🟩 Blocks	Create, fetch, validate blocks	/api/v1/blocks/new
+🟩 Transactions	Add & retrieve transactions	/api/v1/transactions
+🟩 Chain	Validate chain, get full chain	/api/v1/chain
+🟩 Nodes	Register & sync nodes	/api/v1/nodes/register
+🟩 Mining	Simulate proof-of-work mining	/api/v1/mine
+🐳 Running Locally (Docker Setup)
+# Clone the repository
+git clone https://github.com/asohyannick/global-blockchain-system
+cd global-blockchain-system
+
+# Build & run using Docker
+docker-compose up --build
+
+🧩 Contribution Guide
+
+Contributions are highly welcome!
+
+If you'd like to enhance this project:
+
+Fork the repository
+
+Create a feature branch
+
+Commit clean, readable, well-tested code
+
+Submit a Pull Request (PR)
+
+💡 Blockchain evolves quickly—your ideas can help shape this system.
+
+📫 Contact
+
+Email: asohyannick.dev@gmail.com
+
+GitHub: https://github.com/asohyannick
+
+LinkedIn: https://linkedin.com/in/asohyannick
+
+🟩 Project Status
+
+✔ Core blockchain engine implemented
+✔ REST endpoints completed and secured
+✔ MySQL integration optimized
+🚀 Upcoming features: Smart contract simulation + distributed consensus improvements
+
+© 2025 Asoh Yannick — Java Backend Developer
